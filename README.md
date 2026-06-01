@@ -16,7 +16,7 @@ print(greet("Alice"))   # Hello, Alice!
 print(add(2, 3))        # 5
 ```
 
-## Runing
+## Running
 
 ```bash
 python utils.py
